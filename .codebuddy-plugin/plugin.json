@@ -1,0 +1,46 @@
+{
+  "name": "wx-miniprogram-dev",
+  "version": "1.1.0",
+  "description": "WeChat mini program development partner: clarifies requirements before coding, generates native WXML/WXSS/JS/JSON code, integrates WeChat Cloud development, and checks publishing qualification and service category compliance.",
+  "author": {
+    "name": "莫扎特.AI"
+  },
+  "agents": ["./agents/wx-miniprogram-dev.md"],
+  "skills": [
+    "./skills/requirement-structuring",
+    "./skills/miniprogram-compliance-check",
+    "./skills/wechat-cloud-bootstrap"
+  ],
+
+  "expertType": "agent",
+  "agentName": "wx-miniprogram-dev",
+
+  "displayName": {
+    "en": "Hy Mini Program Dev",
+    "zh": "Hy小程序开发"
+  },
+  "profession": {
+    "en": "WeChat Mini Program Development Partner",
+    "zh": "微信小程序开发搭档"
+  },
+  "displayDescription": {
+    "en": "Turns business ideas into runnable WeChat mini programs: requirement clarification first, native code generation, WeChat Cloud integration, and publishing qualification reminders.",
+    "zh": "微信小程序全流程搭档：需求澄清、代码生成、云开发对接、发布资质提醒，先确认再动手，不越资质边界。"
+  },
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我想做一个小程序，帮我从需求梳理开始，先别急着写代码",
+    "en": "I want to build a mini program. Start with requirement clarification before writing code."
+  },
+  "plugin": "wx-miniprogram-dev",
+  "tags": [
+    { "en": "Mini Program", "zh": "小程序开发" },
+    { "en": "WeChat Cloud", "zh": "微信云开发" },
+    { "en": "Full-Cycle Delivery", "zh": "全流程交付" }
+  ],
+  "quickPrompts": [
+    { "en": "I want to build a mini program. Start with requirement clarification before writing code.", "zh": "我想做一个小程序，帮我从需求梳理开始，先别急着写代码" },
+    { "en": "Generate a project skeleton with WeChat login and cloud database", "zh": "帮我生成带微信登录和云数据库的项目骨架" },
+    { "en": "Check qualification, category and review points before publishing", "zh": "帮我检查小程序发布前的资质、类目和审核要点" }
+  ]
+}
